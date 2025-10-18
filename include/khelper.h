@@ -5,6 +5,9 @@
 #include <string>
 #include <vector>
 
+#define TT template <typename T>
+#define TU template <typename T, typename U>
+
 using i8  = int8_t;
 using i16 = int16_t;
 using i32 = int32_t;
@@ -42,4 +45,5 @@ using Option = std::optional<T>;
 using V = void;
 
 using std::getline;
+using std::move;
 using std::to_string;
